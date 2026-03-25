@@ -8,6 +8,6 @@ spring:
     config:
       server:
         native:
-          search-locations: file:///C:\Users\apuppiro\OneDrive - NTT DATA EMEAL\Escritorio\FlashLoanBankProject\config-repo # Cambia esta ruta a tu carpeta real
+          search-locations: file:///c:\Users\soporte\Documents\flashLoanBank\FlashLoanBankProject\config-repo
   profiles:
     active: native
