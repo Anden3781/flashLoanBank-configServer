@@ -1,0 +1,13 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+  cloud:
+    config:
+      server:
+        native:
+          search-locations: file:///C:\Users\apuppiro\OneDrive - NTT DATA EMEAL\Escritorio\FlashLoanBankProject\config-repo # Cambia esta ruta a tu carpeta real
+  profiles:
+    active: native
